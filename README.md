@@ -1,5 +1,9 @@
 # ClaudeFlow — AI-Augmented BPMN Process Orchestrator
 
+> **Archived.** This repository is our entry for UiPath AgentHack 2026 (Maestro BPMN track) in May 2026. The live demo links below no longer work, and the code is not maintained. It stays public as a record of what we built.
+>
+> What we work on now: data scrapers on the Apify Store ([voiddo.com/scrapers](https://voiddo.com/scrapers/?src=gh)), data to order ([voiddo.com/data](https://voiddo.com/data/?src=gh)) and small command line tools ([voiddo.com/packages](https://voiddo.com/packages/?src=gh)).
+
 **UiPath AgentHack 2026 submission** | Track: Maestro BPMN | Prize: $8k–$48k
 
 ClaudeFlow connects [Claude AI](https://anthropic.com/claude) to UiPath Maestro BPMN to create self-healing, intelligently-escalating business process pipelines. Instead of rigid hand-coded exception paths, ClaudeFlow uses Claude to classify exceptions at runtime, generate resolution strategies, and decide whether to retry, escalate to a human, or reroute — all within a live UiPath Orchestrator-managed BPMN process.
